@@ -131,7 +131,7 @@ export default function DashboardPage() {
       <header className="bg-white shadow-sm border-b">
         <div className="max-w-7xl mx-auto px-6 py-4">
           <div className="flex justify-between items-center">
-            <h1 className="text-2xl font-bold text-primary">Academic Command Center</h1>
+            <h1 className="text-2xl font-bold text-primary">Schedulo</h1>
             <div className="flex gap-4 items-center">
               <Link
                 href="/upload"
