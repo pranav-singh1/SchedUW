@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Academic Command Center 🎓
 
 > **Problem Statement:** Create a tool that solves a real specific problem for a UW Madison student.
@@ -260,8 +259,7 @@ MIT License - see [LICENSE](LICENSE) for details
 
 ## Acknowledgments
 
-- Built with Claude Code for rapid development
-- Powered by Anthropic's Claude AI
+- Uses Anthropic's Claude API for syllabus parsing
 - Inspired by the chaos of managing multiple course syllabi at UW Madison
 - Special thanks to frustrated students everywhere who just want to focus on learning
 
@@ -274,59 +272,4 @@ Questions? Issues? Open a GitHub issue or reach out at support@academiccommandce
 **Built for UW Madison students, by UW Madison students.** Stop drowning in syllabi. Start crushing your semester. 🚀
 
 *On, Wisconsin!* 🦡
-=======
-# Syllabus Calendar Generator
 
-An intelligent Next.js application that uses Claude AI to extract academic events from syllabi and generate downloadable calendar files.
-
-## Quick Start
-
-```bash
-# 1. Install dependencies
-npm install
-
-# 2. Add your Anthropic API key to .env.local
-echo "ANTHROPIC_API_KEY=sk-ant-your-key-here" > .env.local
-
-# 3. Start the development server
-npm run dev
-
-# 4. Test the Claude connection
-curl http://localhost:3000/api/test-claude
-```
-
-## Features
-
-- 📄 **PDF & Text Support**: Upload syllabus PDFs or paste text
-- 🤖 **AI-Powered Extraction**: Claude identifies exams, assignments, projects, and quizzes
-- 📅 **Smart Date Resolution**: Handles "Week 5" style references and auto-detects semester start
-- 🎨 **Color-Coded Events**: Visual organization by event type
-- 📥 **Universal Calendar Export**: Download .ics files for any calendar app
-
-## Documentation
-
-See [CLAUDE.md](CLAUDE.md) for complete project documentation, including:
-- Architecture overview
-- API integration details
-- Development workflow
-- Testing instructions
-- Troubleshooting guide
-
-## Project Status
-
-- ✅ **Phase 1 Complete**: Foundation, Claude API integration, type definitions
-- 🚧 **Phase 2 In Progress**: Core extraction logic and API routes
-- ⏳ **Phase 3 Planned**: UI components (future session)
-
-## Tech Stack
-
-- **Framework**: Next.js 14 with TypeScript
-- **AI**: Claude API (Sonnet 4.5)
-- **Calendar**: ics library for .ics generation
-- **PDF**: pdf-parse for text extraction
-- **Styling**: Tailwind CSS
-
-## License
-
-MIT License - See [LICENSE](LICENSE) for details
->>>>>>> 2e4a90d (Started project skeleton)
